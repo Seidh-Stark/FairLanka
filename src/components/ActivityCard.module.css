@@ -1,0 +1,4 @@
+.card{display:flex;border-radius:8px;overflow:hidden;background:white}
+.card img{width:140px;height:100%;object-fit:cover}
+.body{padding:12px}
+.body h4{margin:0 0 6px}

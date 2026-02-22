@@ -1,0 +1,12 @@
+.header{background:transparent;padding:18px 0}
+.row{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;color:var(--primary)}
+.nav{display:flex;gap:18px;align-items:center}
+.nav a{text-decoration:none;color:inherit;padding:8px 6px}
+.active{border-bottom:2px solid var(--primary)}
+.burger{display:none;background:none;border:0;font-size:20px}
+@media(max-width:768px){
+  .nav{position:absolute;right:16px;top:68px;background:white;padding:12px;border-radius:6px;flex-direction:column;display:none}
+  .nav.open{display:flex}
+  .burger{display:block}
+}

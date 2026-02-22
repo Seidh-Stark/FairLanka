@@ -1,0 +1,3 @@
+.card{border-radius:8px;overflow:hidden}
+.card img{width:100%;height:140px;object-fit:cover}
+.card h4{margin:8px}
