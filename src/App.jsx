@@ -3,6 +3,7 @@ import { Routes, Route, NavLink } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import ScrollToTop from './utils/ScrollToTop'
+import WhatsAppButton from './components/WhatsAppButton'
 
 const Home = lazy(() => import('./pages/Home'))
 const About = lazy(() => import('./pages/About'))
@@ -29,6 +30,7 @@ export default function App(){
         </Routes>
       </Suspense>
       <Footer />
+      <WhatsAppButton />
     </div>
   )
 }

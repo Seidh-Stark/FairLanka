@@ -1,0 +1,9 @@
+.testimonials{background-size:cover;background-position:center;padding:48px 0;color:#fff;border-radius:8px;position:relative}
+.testimonials::after{content:'';position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(0,0,0,0.32);pointer-events:none}
+.testimonials .container{position:relative;z-index:2}
+.title{margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:rgba(255,255,255,0.06);padding:18px;border-radius:8px}
+.card p{margin:0 0 8px}
+.card cite{font-size:13px;color:rgba(255,255,255,0.85)}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}

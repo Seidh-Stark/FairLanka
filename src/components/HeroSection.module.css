@@ -1,3 +1,6 @@
-.hero{padding:80px 0;background:linear-gradient(180deg, #fff 0%, #f6fbfb 100%)}
-.title{font-size:36px;margin:0 0 8px}
-.subtitle{color:var(--muted);margin:0}
+.hero{padding:120px 0 80px;background-size:cover;background-position:center;color:#fff;position:relative}
+.hero::after{content:'';position:absolute;left:0;right:0;top:0;bottom:0;background:linear-gradient(180deg, rgba(0,0,0,0.36), rgba(0,0,0,0.14));pointer-events:none}
+.content{position:relative;z-index:2;padding:48px 0}
+.title{font-size:52px;margin:0 0 12px;line-height:1.02}
+.subtitle{color:rgba(255,255,255,0.95);margin:0;font-size:18px;max-width:720px}
+

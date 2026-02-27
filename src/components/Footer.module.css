@@ -1,3 +1,54 @@
-.footer{background:#f8f8f8;padding:24px 0;margin-top:40px}
-.content{display:flex;justify-content:space-between;align-items:center}
-@media(max-width:768px){.content{flex-direction:column;gap:8px}}
+.footer{background:linear-gradient(135deg, rgba(15,15,15,0.92) 0%, rgba(10,50,50,0.88) 100%), url('/Fair Lanka UI Materials/Home/footer-back-pic.jpg');background-size:cover;background-position:center;background-attachment:fixed;color:#fff;position:relative;overflow:hidden}
+
+.bgOverlay{position:absolute;left:0;right:0;top:0;bottom:0;background:linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.7) 100%);z-index:0}
+
+.footerContent{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;padding:48px 0 32px;position:relative;z-index:1;border-bottom:1px solid rgba(255,255,255,0.1)}
+
+.column{display:flex;flex-direction:column}
+
+.colTitle{font-size:13px;font-weight:800;letter-spacing:1.2px;margin:0 0 16px;text-transform:uppercase;color:#fff}
+
+.links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.links li a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:13px;transition:all .22s;display:inline-block;padding:4px 0}
+.links li a:hover{color:#fff;padding-left:6px;border-left:3px solid var(--primary)}
+
+.socialBox{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.fbLarge{display:inline-flex;width:120px;height:120px;border-radius:8px;overflow:hidden;background:rgba(59,89,152,0.8);color:#fff;transition:all .22s;align-items:center;justify-content:center}
+.fbLarge:hover{background:rgba(59,89,152,1);transform:scale(1.05)}
+
+.socialIcons{display:flex;gap:12px;flex-wrap:wrap}
+.socialIcon{display:inline-flex;width:40px;height:40px;border-radius:6px;background:rgba(255,255,255,0.1);color:#fff;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:14px;transition:all .22s;border:1px solid rgba(255,255,255,0.2)}
+.socialIcon:hover{background:var(--primary);border-color:var(--primary);transform:translateY(-4px)}
+
+.newsletterForm{display:flex;flex-direction:column;gap:10px}
+.newsletterForm input,.newsletterForm textarea{padding:10px 12px;background:rgba(255,255,255,0.9);border:1px solid rgba(255,255,255,0.3);border-radius:6px;font-size:12px;font-family:inherit;color:#111;outline:none;transition:all .22s}
+.newsletterForm input::placeholder,.newsletterForm textarea::placeholder{color:#999}
+.newsletterForm input:focus,.newsletterForm textarea:focus{background:#fff;border-color:var(--primary);box-shadow:0 0 0 3px rgba(10,107,107,0.1)}
+.submitBtn{padding:10px 16px;background:var(--primary);color:#fff;border:0;border-radius:6px;font-weight:700;cursor:pointer;font-size:12px;transition:all .22s;text-transform:uppercase;letter-spacing:0.5px}
+.submitBtn:hover{background:var(--primary);filter:brightness(1.1);transform:translateY(-2px);box-shadow:0 6px 12px rgba(10,107,107,0.3)}
+.submitBtn:active{transform:translateY(0)}
+
+.bottom{background:rgba(0,0,0,0.4);padding:24px 0;position:relative;z-index:1;border-top:1px solid rgba(255,255,255,0.1)}
+
+.bottomContent{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+
+.logoSection{display:flex;gap:16px;align-items:flex-start}
+.logoIcon{width:50px;height:50px;background:rgba(255,255,255,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logoSection h3{margin:0 0 4px;font-size:16px;font-weight:700}
+.logoSection p{margin:4px 0;font-size:12px;color:rgba(255,255,255,0.75);line-height:1.4}
+
+.copyright{text-align:right;font-size:12px;color:rgba(255,255,255,0.6)}
+.copyright p{margin:0}
+
+@media(max-width:1200px){
+  .footerContent{grid-template-columns:repeat(2,1fr);gap:24px}
+}
+
+@media(max-width:768px){
+  .footerContent{grid-template-columns:1fr;gap:24px;padding:32px 0}
+  .bottomContent{flex-direction:column;align-items:flex-start}
+  .copyright{text-align:left}
+  .fbLarge{width:100px;height:100px}
+  .socialIcons{width:100%}
+  .socialIcon{flex:1;max-width:calc(25% - 9px)}
+}
