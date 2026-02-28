@@ -4,7 +4,7 @@ const packages = [
     title: 'Cultural Explorer',
     price: 299,
     days: 3,
-    image: '/Fair Lanka UI Materials/Home/testimonials-back-pic.jpg',
+    image: 'https://images.pexels.com/photos/4827/nature-forest-trees-natural.jpg?auto=compress&cs=tinysrgb&w=800',
     short: 'Explore cultural sites and local life.',
     description: 'Detailed 3-day cultural tour across historic sites.'
   },
@@ -13,7 +13,7 @@ const packages = [
     title: 'Beach Relaxation',
     price: 399,
     days:5,
-    image: '/Fair Lanka UI Materials/Home/activities-back-pic.jpg',
+    image: 'https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=800',
     short: 'Sun, sand and sea.',
     description: 'Relax on Sri Lanka’s finest beaches.'
   }
@@ -22,7 +22,7 @@ const packages = [
     title: 'Wildlife & Safari',
     price: 349,
     days:4,
-    image: '/Fair Lanka UI Materials/Home/day-tours-back-pic.jpg',
+    image: 'https://images.pexels.com/photos/1661179/pexels-photo-1661179.jpeg?auto=compress&cs=tinysrgb&w=800',
     short: 'National parks and wildlife watching.',
     description: 'Experience Sri Lanka’s wildlife on guided safaris.'
   },
@@ -31,7 +31,7 @@ const packages = [
     title: 'Hill Country Escape',
     price: 279,
     days:3,
-    image: '/Fair Lanka UI Materials/Home/footer-back-pic.jpg',
+    image: 'https://images.pexels.com/photos/1105470/pexels-photo-1105470.jpeg?auto=compress&cs=tinysrgb&w=800',
     short: 'Tea plantations and scenic trains.',
     description: 'Scenic hill country tour with tea estate visits.'
   }

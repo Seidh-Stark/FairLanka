@@ -3,6 +3,7 @@ import styles from './DestinationCard.module.css'
 import { motion } from 'framer-motion'
 
 export default function DestinationCard({data}){
+  const imgSrc = data.image.startsWith('http') ? data.image : encodeURI(data.image)
   return (
     <motion.div 
       className={styles.card}
@@ -12,7 +13,7 @@ export default function DestinationCard({data}){
       transition={{duration:0.5, ease:'easeOut'}}
       whileHover={{y:-12, scale:1.02}}
     >
-      <img loading="lazy" src={encodeURI(data.image)} alt={data.title} />
+      <img loading="lazy" src={imgSrc} alt={data.title} />
       <h4>{data.title}</h4>
     </motion.div>
   )

@@ -6,7 +6,7 @@ export default function WhatsAppButton(){
   const message = 'Hi, I am interested in your tours. Can you help me?'
   
   const handleClick = () => {
-    const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
+    const url = `https://wa.me/${+94769132482}?text=${encodeURIComponent(message)}`
     window.open(url, '_blank')
   }
   

@@ -14,8 +14,33 @@
   cursor:pointer;
   box-shadow:0 4px 12px rgba(37,211,102,0.4);
   transition:all .3s cubic-bezier(0.34, 1.56, 0.64, 1);
-  z-index:50;
+  z-index:9999;
   font-size:24px;
+  animation:float 3s ease-in-out infinite;
+  overflow:hidden;
+}
+.whatsappBtn::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(135deg, rgba(255,255,255,0.3), transparent);
+  opacity:0;
+  transition:opacity .3s ease;
+}
+.whatsappBtn:hover::before{
+  opacity:1;
+}
+.whatsappBtn:hover{
+  transform:scale(1.12);
+  box-shadow:0 8px 24px rgba(37,211,102,0.5);
+}
+.whatsappBtn:active{
+  transform:scale(0.95);
+}
+
+@keyframes float{
+  0%, 100%{transform:translateY(0)}
+  50%{transform:translateY(-8px)}
 }
 
 .whatsappBtn:hover{
